@@ -14,10 +14,6 @@ Unlike conventional black-box classifiers that return only a predicted grade, Re
 
 The project builds upon our research on **Lesion-Aware Explainable AI for Diabetic Retinopathy Grading on Fundus Images** and incorporates our proposed **Consensus-Calibrated Explanation Map (CCEM)** framework.
 
-> **Status:** Research prototype / frontend demonstration  
-> **Intended use:** Clinical decision support research only  
-> **Not intended for autonomous diagnosis or clinical deployment**
-
 ---
 
 ## Overview
