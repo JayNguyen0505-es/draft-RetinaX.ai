@@ -1,10 +1,8 @@
-# RetinX.ai
+# RetinaX.ai
 
 ### Explainable AI for Diabetic Retinopathy Grading
 
-**Faster grading. Visible evidence. Clinician control.**
-
-RetinX.ai is a research-driven explainable AI platform designed to support clinicians in grading **Diabetic Retinopathy (DR)** from retinal fundus images.
+RetinaX.ai is a research-driven explainable AI platform designed to support clinicians in grading **Diabetic Retinopathy (DR)** from retinal fundus images.
 
 Unlike conventional black-box classifiers that return only a predicted grade, RetinX.ai is designed to provide both the **AI assessment** and the **visual evidence behind that assessment**, allowing clinicians to inspect the retinal regions that influenced the model's decision.
 
